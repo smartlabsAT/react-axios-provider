@@ -5,6 +5,29 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.4.0] - 2026-12-18
+
+### Changed
+- tsup 8.5.1 → 9.0.0
+- Vitest 4.1.7 → 5.1.2, jsdom 29.1.1 → 31.3.0, @testing-library/jest-dom 6.9.1 → 8.0.0
+- release-it 20.0.1 → 21.3.0, lint-staged 16.2 → 17.7.0, lefthook 2.1.8 → 2.3.3
+- ESLint 10.4 → 10.17, typescript-eslint 8.60 → 8.76, @eslint-react/eslint-plugin 5.8.6 → 5.30.9
+- React 19.2.6 → 19.3.1, Axios 1.16.1 → 1.22.0, Vite 8.0.14 → 8.4.4, prettier 3.8.3 → 3.10.3
+- @types/node 25.9.1 → 24.19.5 (aligned with the Node version used for development)
+- Development toolchain requires Node.js ^22.22.2 or >=24.15 (`.nvmrc` pins Node 24); requirements for consumers are unchanged
+- Removed `ignoreDeprecations` from tsconfig.json (no longer needed with tsup 9)
+
+### Added
+- @testing-library/dom as explicit dev dependency (required peer dependency of jest-dom 7+)
+- `.nvmrc` for the development Node.js version
+
+### Removed
+- Unused dev dependencies: husky, concurrently, ts-node, tsconfig-paths, tsx, axios-mock-adapter, @types/react-test-renderer
+- Stale `.husky` directory (git hooks are managed by lefthook)
+
+### Security
+- Resolved all critical and high `pnpm audit` findings in the development toolchain (190 findings → 1 moderate). The published package has no runtime dependencies and is not affected.
+
 ## [1.3.0] - 2026-05-27
 
 ### Changed
