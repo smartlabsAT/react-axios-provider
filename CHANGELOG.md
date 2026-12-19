@@ -5,10 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [2.0.0] - 2026-12-19
 
 ### BREAKING CHANGES
 - The `axios` peer dependency now requires `^1.20.0` (previously `^1.8.2`). Axios versions below 1.20.0 are affected by known security advisories, all of which are fixed in 1.20.0. Projects that cannot upgrade Axios yet can stay on react-axios-provider 1.x (1.4.0), which keeps `axios ^1.8.2`.
+
+### Migration
+- No API changes. Update `axios` to 1.20.0 or newer, then upgrade react-axios-provider to 2.0.0.
 
 ### Changed
 - README: Axios requirement updated and compatibility table for 1.x and 2.x added
