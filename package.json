@@ -1,7 +1,7 @@
 {
   "name": "react-axios-provider",
   "description": "A minimalist yet powerful React context provider that supplies a configurable **Axios instance**",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "author": "Christopher Schwarz",
   "license": "MIT",
   "keywords": [
@@ -86,7 +86,7 @@
     "vitest": "5.1.2"
   },
   "peerDependencies": {
-    "axios": "^1.8.2",
+    "axios": "^1.20.0",
     "react": ">=18",
     "react-dom": ">=18"
   }

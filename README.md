@@ -18,8 +18,21 @@ A flexible React Context provider for managing Axios instances throughout your a
 ## 📋 Requirements
 
 - React >=18
-- Axios ^1.8.2
+- Axios ^1.20.0
 - Node.js >=18.0.0
+
+### Compatibility
+
+| react-axios-provider | Axios | React |
+|----------------------|-------|-------|
+| 2.x | ^1.20.0 | >=18 |
+| 1.x | ^1.8.2 | >=18 |
+
+Version 2.x requires Axios 1.20.0 or newer, because older Axios releases are affected by known security advisories. If you cannot upgrade Axios yet, stay on the 1.x line:
+
+```bash
+npm install react-axios-provider@^1
+```
 
 ## Installation 📦
 
